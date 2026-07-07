@@ -1,0 +1,21 @@
+# Data (PaySim CSV is ~470MB - too large for GitHub, download separately)
+*.csv
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (optional - remove if you want to version trained models)
+*.pkl
+*.joblib
